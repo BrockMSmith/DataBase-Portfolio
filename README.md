@@ -2,9 +2,7 @@
 ### Ferris State University
 
 **Student:** Brock Smith  
-**Course:** ISIN 325 – Database Management  
-**Instructor:** Dr. Gerald Emerick  
-**Semester:** Fall 2026
+
 
 ---
 
